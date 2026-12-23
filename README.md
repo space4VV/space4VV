@@ -6,6 +6,13 @@
 
 ---
 
+### 🚀 Featured Project
+
+**[Nudg](https://thenudg.com)**: a wellness and productivity web app for remote workers, which I co-built and launched.  
+Smart timers, guided exercises and insights to help build healthier work habits.
+
+---
+
 ### 🧰 Tech Stack  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
